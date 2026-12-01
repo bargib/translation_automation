@@ -50,10 +50,9 @@ Ohne diese Angaben übersetzt der Agent nicht, sondern fragt nach:
 * **Anführungszeichen** wie im Englischen:  `"…"` statt `„…“`, auch wenn die Quelle `“…”` verwendet.
 * **Geschütztes Leerzeichen (nbsp, `U+00A0`)**
   * vor der Ellipse: `Lade …` ➡️ `Lade` + nbsp + `…`
-  * zwischen Zahl und Einheit bzw. Zeichen – immer, egal ob `%`, `°` oder `€`: `50` + nbsp + `%` *(M4)*
-  * in "z. B.": `z.` + nbsp + `B.` – weder `z.B.` noch `z. B.` mit normalem Leerzeichen. *(M5)*
+  * zwischen Zahl und Einheit bzw. Zeichen – immer, egal ob `%`, `°` oder `€`: `50` + nbsp + `%`
+  * in "z. B.": `z.` + nbsp + `B.` – weder `z.B.` noch `z. B.` mit normalem Leerzeichen.
 * Keine doppelten Leerzeichen. Tipp: Leerzeichen im Editor anzeigen lassen.
-* Sonderzeichen wie `` ` `` aus der Quelle kopieren statt abtippen – besonders wichtig in der Dokumentation (Sphinx).
 
 #### 1.4.4 Beschlossene Regeln
 
@@ -124,6 +123,21 @@ Diese Punkte sind offen oder nicht beschlossen. Der Agent übernimmt die vorhand
 * "Federation" / "föderiert"
 * Wiederholungen, die gewollt sein können, z. B. `Diese Regeln regeln den Zugriff`
 
+## 1.8 Besonderheiten zur Benutzerdokumentation
+
+URL auf Transifex: https://app.transifex.com/nextcloud/nextcloud-user-documentation/dashboard/
+
+Diese basiert auf Sphinx, einem Dokumentationswerkzeug.
+Projekt-URL: https://www.sphinx-doc.org/en/master/index.html inkl. Dokumentation
+
+Die Benutzerdokumentation von Nextcloud gibt es nur in der formalen Variante `de_DE`.
+
+Sphinx hat eine eigene Syntax. Die Syntax ink. Formatierung muss unbedingt beibehalten werden.
+
+| Fehlerart | Falsch | Richtig |
+|---|---|---|
+| Falsche Formatierung in Übersetzung z. B. ``Text`` | "Text" | ``Text`` |
+ 
 ## 🔧 2. Automatische Prüfung
 `tools/check_translations.py` prüft Übersetzungen auf die Regeln oben. Benötigt nur Python 3.9+ ohne weitere Pakete.
 
