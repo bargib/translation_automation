@@ -58,7 +58,7 @@ Ohne diese Angaben übersetzt der Agent nicht, sondern fragt nach:
 #### 1.4.4 Beschlossene Regeln
 
 * `Achtung` statt `Warnung`, `einrichten` statt `konfigurieren` (außer beim technischen Vorgang), keine Füllwörter wie `wirklich` oder `erfolgreich`, die nicht in der Quelle stehen.
-* `Administration` statt `Administrator`/`Administratorin`, für ein einzelnes Konto `Administrationskonto`. `Benutzer` statt `Nutzer` und nicht `Benutzende`, aber nur für Nextcloud-Konten: `Privatnutzer`, `Mastodon-Konten`.
+* `Administration` statt `Administrator`/`Administratorin`, für ein einzelnes Konto `Administrationskonto`. `Benutzer` statt `Nutzer` und nicht `Benutzende`, aber nur für Nextcloud-Konten: `Privatnutzer`, `Mastodon-Konten`. Ausnahme: "guest user" in Talk ist immer `Gastbenutzer`, auch ohne Nextcloud-Konto.
 * `Gruppenordner` für "group folder" und `Team-Ordner` für "Team folder": zwei verschiedene Dinge.
 * `%n-mal`, `3-mal` statt `%n Mal`.
 * Ein Bindestrich wird immer dann verwendet, wenn er das Wort schneller und besser erfassbar macht.
@@ -95,6 +95,7 @@ Ohne diese Angaben übersetzt der Agent nicht, sondern fragt nach:
 | paused | angehalten / pausiert | kein fester Begriff; bei Musik "pausiert" |
 | Smart Picker | Smart Picker | bleibt als Eigenname unübersetzt |
 | user | Benutzer | nicht "Nutzer", nur für Nextcloud-Konten|
+| guest user (Talk) | Gastbenutzer | nicht "Gastnutzer"; gilt auch für externe Gastbenutzer ohne Nextcloud-Konto. "guest" allein bleibt "Gast" |
 | team folder | Team-Ordner | (nicht Teamordner) |
 | group folder | Gruppenordner | eigenes Konzept neben "Team folder" ➡️ "Team-Ordner" (4.3), beide nicht vermischen |
 | *n* times | `%n-mal`, `3-mal`, ausgeschrieben `dreimal` | nicht `%n Mal`; als Nomen aber `zum %n. Mal`, `zum ersten Mal` [Duden](https://www.duden.de/rechtschreibung/mal_zu_irgendeiner_Zeit) |
