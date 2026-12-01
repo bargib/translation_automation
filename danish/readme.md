@@ -1,5 +1,6 @@
 # 🤖 Nextclouds retningslinjer for AI-oversættelse (EN ➡️ DA)
 
-Alle regler for agenten står i [agent-guideline.md](agent-guideline.md): arbejdsgang, faste regler, stil, faste termer og kilder.
+- [agent-guideline.md](agent-guideline.md): instruktioner til agenten (grundregler, kilder, arbejdsgang, faldgruber). Skrevet på engelsk, så andre sprogteams også kan bruge dem.
+- [beslutninger.md](beslutninger.md): de danske grundprincipper og faste termer med fravalgte ord, kilde og dato. Facit for terminologi og stil.
 
-Forslag til ændringer: opret et issue eller en pull request.
+Hver oversættelse læses og godkendes af et menneske, før den sendes til Transifex.
