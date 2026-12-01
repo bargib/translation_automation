@@ -169,6 +169,7 @@ _PLACEHOLDER = re.compile(r"%(?:\d+\$)?[sdfun]|\{[A-Za-z0-9_.-]+\}")
 TERMS = {
     r"\bTeamordner": "Team-Ordner",
     r"\bLinkvorschau": "Link-Vorschau",
+    r"\bGastnutzer": "Gastbenutzer",
 }
 
 

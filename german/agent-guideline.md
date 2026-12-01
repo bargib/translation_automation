@@ -151,7 +151,7 @@ python3 -m unittest discover -s tests
 | `quotes` | Fehler | keine deutschen Anführungszeichen |
 | `double-space` | Fehler | keine doppelten Leerzeichen |
 | `master-slave` | Fehler | keine Master/Slave-Formulierungen |
-| `term` | Fehler | Team-Ordner, Link-Vorschau; "group folder" nicht als "Team-Ordner" |
+| `term` | Fehler | Team-Ordner, Link-Vorschau, Gastbenutzer (nicht "Gastnutzer"); "group folder" nicht als "Team-Ordner" |
 | `times` | Fehler | `%n-mal` statt `%n Mal` |
 | `wording` | Hinweis | "Benutzer" statt "Nutzer", wenn die Quelle "user" enthält; "Administration" bzw. "Administrationskonto" statt "Administrator(in)" |
 | `formal-in-informal` | Fehler | "Sie/Ihnen/Ihre" mitten im Satz in `de` |

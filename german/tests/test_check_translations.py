@@ -56,6 +56,14 @@ class RuleTests(unittest.TestCase):
         self.assertIn("term", codes("Link preview", "Linkvorschau"))
         self.assertNotIn("term", codes("Team folder", "Team-Ordner"))
 
+    def test_guest_user_term(self):
+        self.assertIn("term", codes("external guest users", "externe Gastnutzer"))
+        self.assertIn("term", codes("for guest users", "für Gastnutzern"))
+        self.assertIn("term", codes("Talk guest user", "Talk-Gastnutzer"))
+        self.assertNotIn("term", codes("external guest users", "externe Gastbenutzer"))
+        self.assertNotIn("term", codes("Guests", "Gäste"))
+        self.assertNotIn("term", codes("Reddit user", "Reddit-Nutzer"))
+
     def test_filler_words(self):
         self.assertIn("filler", codes("Delete file?", "Datei wirklich löschen?"))
         self.assertNotIn("filler", codes("Really delete file?", "Datei wirklich löschen?"))
